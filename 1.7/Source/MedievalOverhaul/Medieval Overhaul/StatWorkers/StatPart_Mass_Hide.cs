@@ -20,7 +20,7 @@ namespace MedievalOverhaul
                     if (comp != null)
                     {
                         if (comp.leatherAmount > comp.Props.leatherAmount)
-                            val = comp.massValue;
+                            val = comp.leatherAmount * comp.Props.leatherType.GetStatValueAbstract(StatDefOf.Mass);
                     }
                 }
             }
